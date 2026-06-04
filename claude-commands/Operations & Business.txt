@@ -1,0 +1,14 @@
+Operations & Business
+=====================
+
+| Command                           | What it does                                                  |
+|-----------------------------------|---------------------------------------------------------------|
+| /operations:runbook               | Creates/updates operational runbooks                          |
+| /operations:status-report         | Generates status reports with KPIs, risks, action items       |
+| /operations:capacity-plan         | Plans resource capacity and utilization forecasting           |
+| /operations:change-request        | Creates change management requests with rollback plans        |
+| /operations:risk-assessment       | Identifies, assesses, and mitigates operational risks         |
+| /operations:process-optimization  | Analyzes and improves business processes                      |
+| /operations:process-doc           | Documents business processes — flowcharts, RACI, SOPs         |
+| /operations:compliance-tracking   | Tracks compliance requirements and audit readiness            |
+| /operations:vendor-review         | Evaluates vendors with cost analysis and recommendations      |

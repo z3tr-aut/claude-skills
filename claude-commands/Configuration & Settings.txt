@@ -1,0 +1,8 @@
+Configuration & Settings
+========================
+
+| Command                    | What it does                                                        |
+|----------------------------|---------------------------------------------------------------------|
+| /update-config             | Edits settings.json — hooks, permissions, env vars, automated behaviors |
+| /keybindings-help          | Customizes keyboard shortcuts in ~/.claude/keybindings.json         |
+| /less-permission-prompts   | Scans transcripts and adds an allowlist to reduce permission prompts |

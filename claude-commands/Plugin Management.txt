@@ -1,0 +1,9 @@
+Plugin Management
+=================
+
+| Command                                        | What it does                                          |
+|------------------------------------------------|-------------------------------------------------------|
+| /anthropic-skills:skill-creator                | Creates, modifies, and measures new skills            |
+| /anthropic-skills:setup-cowork                 | Guided Cowork setup — install plugins, connect tools  |
+| /cowork-plugin-management:create-cowork-plugin | Creates a new plugin from scratch                     |
+| /cowork-plugin-management:cowork-plugin-customizer | Customizes a plugin for your org's tools and workflows |

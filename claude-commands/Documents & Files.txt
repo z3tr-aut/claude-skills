@@ -1,0 +1,14 @@
+Documents & Files
+=================
+
+| Command                    | What it does                                              |
+|----------------------------|-----------------------------------------------------------|
+| /anthropic-skills:pdf      | Read, extract, or work with PDF files                     |
+| /anthropic-skills:docx     | Create, read, edit Word documents (.docx)                 |
+| /anthropic-skills:pptx     | Create, read, edit PowerPoint files (.pptx)               |
+| /anthropic-skills:xlsx     | Work with spreadsheet files                               |
+| /pdf-viewer:open           | Opens a PDF in an interactive viewer                      |
+| /pdf-viewer:view-pdf       | View and collaborate on a PDF visually                    |
+| /pdf-viewer:annotate       | Propose and review PDF markup collaboratively             |
+| /pdf-viewer:fill-form      | Fill PDF form fields with live visual feedback            |
+| /pdf-viewer:sign           | Place a signature/initials image on a PDF                 |

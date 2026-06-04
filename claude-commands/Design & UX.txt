@@ -1,0 +1,16 @@
+Design & UX
+===========
+
+| Command                               | What it does                                                    |
+|---------------------------------------|-----------------------------------------------------------------|
+| /design:design-system                 | Audits or extends your design system                            |
+| /design:ux-copy                       | Writes or reviews microcopy, error messages, CTAs               |
+| /design:design-critique               | Structured feedback on usability and hierarchy                  |
+| /design:accessibility-review          | WCAG 2.1 AA accessibility audit                                 |
+| /design:user-research                 | Plans, conducts, and synthesizes user research                  |
+| /design:research-synthesis            | Synthesizes research into themes and recommendations            |
+| /design:design-handoff                | Generates developer handoff specs from a design                 |
+| /anthropic-skills:canvas-design       | Creates visual art as .png/.pdf using design principles         |
+| /anthropic-skills:algorithmic-art     | Creates algorithmic art using p5.js with seeded randomness      |
+| /anthropic-skills:theme-factory       | Styles artifacts (slides, docs, HTML) with a theme              |
+| /anthropic-skills:web-artifacts-builder | Builds multi-component HTML artifacts using modern frontend tools |

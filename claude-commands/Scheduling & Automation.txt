@@ -1,0 +1,8 @@
+Scheduling & Automation
+=======================
+
+| Command                        | What it does                                               |
+|--------------------------------|------------------------------------------------------------|
+| /loop                          | Runs a prompt/command on a recurring interval, self-paced  |
+| /schedule                      | Creates/manages scheduled remote agents on cron schedules  |
+| /anthropic-skills:schedule     | Another schedule interface for on-demand or interval tasks |

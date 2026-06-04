@@ -1,0 +1,6 @@
+Memory
+======
+
+| Command                               | What it does                                              |
+|---------------------------------------|-----------------------------------------------------------|
+| /anthropic-skills:consolidate-memory  | Merges duplicate memories, fixes stale facts, prunes the index |

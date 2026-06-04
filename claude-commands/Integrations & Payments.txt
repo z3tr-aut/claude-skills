@@ -1,0 +1,7 @@
+Integrations & Payments
+=======================
+
+| Command                               | What it does                                              |
+|---------------------------------------|-----------------------------------------------------------|
+| /anthropic-skills:stripe-integration  | Implements Stripe payment processing                      |
+| /anthropic-skills:internal-comms      | Writes internal communications in your company's format   |

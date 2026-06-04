@@ -1,0 +1,10 @@
+Development & Code
+==================
+
+| Command                | What it does                                              |
+|------------------------|-----------------------------------------------------------|
+| /init                  | Creates a CLAUDE.md file documenting your codebase        |
+| /review                | Reviews a pull request                                    |
+| /security-review       | Runs a security audit on pending branch changes           |
+| /simplify              | Reviews changed code for quality/efficiency and fixes issues |
+| /claude-api            | Builds, debugs, and optimizes Claude API / Anthropic SDK apps |
